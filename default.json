@@ -10,6 +10,7 @@
         "docker:pinDigests",
         "github>TotallyNotRobots/renovate-config//configs/pr-meta.json",
         "github>TotallyNotRobots/renovate-config//configs/pr-manager-labels.json",
-        "github>TotallyNotRobots/renovate-config//configs/pr-update-type-labels.json"
+        "github>TotallyNotRobots/renovate-config//configs/pr-update-type-labels.json",
+        "github>TotallyNotRobots/renovate-config//configs/pr-datasource-labels.json"
     ]
 }
